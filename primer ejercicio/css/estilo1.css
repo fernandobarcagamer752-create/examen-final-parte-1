@@ -1,0 +1,44 @@
+*{
+    padding: 10px;
+    margin: 5px;
+    font-family: 'Times New Roman', Times, serif;
+    border-color: black;
+    border-radius: 10px;
+}
+.titulo{
+    background-color: green;
+    text-align: center;
+    border: 10px;
+
+}
+.padre{
+    background-color: red;
+    padding: 10px;
+    margin: 5px;
+}
+.hijo1{
+    background-color: blue;
+    padding: 10px;
+    margin: 5px;
+}
+.hijo2{
+    background-color: salmon;
+    padding: 10px;
+    margin: 5px;
+}
+.hijo3{
+    background-color: antiquewhite;
+    padding: 10px;
+    margin: 5px;
+}
+.hijo4{
+    background-color: burlywood;
+    padding: 10px;
+    margin: 5px;
+}
+.footer{
+    background-color: aqua;
+    text-align: center;
+    padding: 10px;
+    margin: 5px;
+}

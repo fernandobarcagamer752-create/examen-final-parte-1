@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>primer ejercicio</title>
+    <link rel="stylesheet" href="css/estilo1.css">
+    <style>
+        .grilla {
+            display: grid;
+            /* Definimos 4 columnas y 5 filas */
+            grid-template-columns: repeat(4, 50px);
+            grid-template-rows: repeat(5, 50px);
+            gap: 5px;
+            /* Dibujamos la P: 'p' es bloque negro, '.' es espacio vacío */
+            grid-template-areas:
+                "p p p p"
+                "p . . p"
+                "p p p p"
+                "p . . ."
+                "p . . .";
+        }
+
+        /* Todos los bloques hijos se pintan de negro por defecto */
+        .grilla div {
+            background-color: #222;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+   <div class="titulo">
+        <h1>EXAMEN FINAL DE ARGANI BARCA PAULO(parte 1)</h1>
+   </div>
+    <div class="padre">
+        <div class="hijo1"> Menu
+            <img src="imag/7g.jpg" alt="">
+            <p>bienvenido al mundial 2026</p>
+            
+        </div>
+        <div class="hijo2">
+            <a href="pags/bienvenida.html">bienvenida</a>
+        </div>
+        <div class="hijo3">
+            <a href="pags/perfil.html">PERFIL</a>
+        </div>
+        <div class="hijo4">Publicidad</div>
+    </div>
+    <div class="footer">
+        <h1>Diseñado por: Argani Barca Paulo Fernando, 2026</h1>
+    </div>
+</body>
+</html>
